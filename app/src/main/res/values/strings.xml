@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">LabMobile__1</string>
+    <string name="app_name">Визитка</string>
+    <string name="name">Мымрин Константин</string>
+    <string name="group">Группа Б23-191-1 3 курс</string>
+    <string name="email">Game.kost.9net@mail.ru</string>
+    <string name="phone">+7(950)83072-99</string>
 </resources>
+
+
+
+

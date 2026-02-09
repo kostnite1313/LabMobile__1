@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.labmobile__1"
+    namespace = "com.example.LabMobile__1"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.labmobile__1"
+        applicationId = "com.example.LabMobile__1"
         minSdk = 31
         targetSdk = 36
         versionCode = 1
